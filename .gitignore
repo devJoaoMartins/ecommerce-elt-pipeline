@@ -1,0 +1,29 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Logs
+logs/
+*.log
+
+# dbt (artefatos gerados)
+DataEcommerce/target/
+DataEcommerce/dbt_packages/
+DataEcommerce/logs/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
